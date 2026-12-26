@@ -1,0 +1,109 @@
+import { readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { API_ENDPOINTS } from '../src/content/apiReference.js';
+import { ATTRIBUTION, SITE_NAME } from '../src/content/site.js';
+
+const CONTENT_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content');
+const IDENTITY = JSON.parse(readFileSync(join(CONTENT_DIR, 'identity.json'), 'utf8'));
+const MANIFEST = JSON.parse(readFileSync(join(CONTENT_DIR, '..', '..', '..', 'api.json'), 'utf8'));
+const DATA_DATE = JSON.parse(readFileSync(join(CONTENT_DIR, '..', '..', '..', 'data', 'meta.json'), 'utf8')).latest_fetched_at.slice(0, 10);
+
+export function buildLlmsTxt(siteUrl) {
+  const lines = [
+    `# ${SITE_NAME}`,
+    '',
+    `> Free, keyless JSON REST API checking whether an Indian IFSC code is still listed in razorpay/ifsc releases and returning sourced merger replacements.`,
+    '',
+    `Base URL: ${siteUrl}`,
+    `Attribution: ${ATTRIBUTION}`,
+    '',
+    '## Endpoints',
+    ...API_ENDPOINTS.map((ep) => `- \`${ep.method} ${ep.path}\` — ${ep.summary}`),
+    '',
+    '## Example requests',
+    ...MANIFEST.routes.filter((r) => r.kind === 'api').map((r) => `- ${siteUrl}${r.path}`),
+    '',
+    '## Machine-Readable Specs',
+    `- OpenAPI 3.1: ${siteUrl}/openapi.json`,
+    `- Full Agent Reference: ${siteUrl}/llms-full.txt`,
+    `- Sitemap: ${siteUrl}/sitemap.xml`,
+    '',
+    '## About',
+    `- About and contact: ${siteUrl}/about`,
+    `- Maintainer: ${IDENTITY.person.name} (${IDENTITY.person.url})`,
+    `- Source code: ${IDENTITY.project.repo}`,
+    '',
+  ];
+  return lines.join('\n');
+}
+
+export function buildLlmsFullTxt(siteUrl) {
+  const sections = API_ENDPOINTS.map(
+    (ep) =>
+      `### ${ep.method} ${ep.path}\n${ep.summary}\n${ep.query}\n\n\`\`\`bash\ncurl -s "${siteUrl}${ep.example}"\n\`\`\``,
+  );
+  return [buildLlmsTxt(siteUrl), '## Detailed Reference', ...sections, ''].join('\n\n');
+}
+
+export function buildOpenApiSpec(siteUrl) {
+  const paths = {};
+  for (const ep of API_ENDPOINTS) {
+    paths[ep.path] = {
+      get: {
+        summary: ep.summary,
+        ...(ep.path.includes('{code}')
+          ? {
+              parameters: [
+                {
+                  name: 'code',
+                  in: 'path',
+                  required: true,
+                  schema: { type: 'string', pattern: '^[A-Za-z]{4}0[A-Za-z0-9]{6}$' },
+                },
+              ],
+            }
+          : {}),
+        responses: {
+          200: { description: 'Successful JSON envelope `{ success: true, data, meta }`' },
+          400: { description: 'Validation error (`INVALID_IFSC`)' },
+          404: { description: 'Code not in checked releases or sheets (`UNKNOWN_IFSC`)' },
+          429: { description: 'Rate limit exceeded (`RATE_LIMITED`)' },
+        },
+      },
+    };
+  }
+  return {
+    openapi: '3.1.0',
+    info: {
+      title: SITE_NAME,
+      version: '1.0.0',
+      description: 'Keyless REST API checking IFSC listing status across razorpay/ifsc releases and six published merger sheets.',
+      contact: {
+        name: IDENTITY.person.name,
+        url: `${siteUrl}/about#contact`,
+        email: IDENTITY.contact.primaryEmail,
+      },
+    },
+    servers: [{ url: siteUrl }],
+    paths,
+  };
+}
+
+export function buildSitemapXml(siteUrl, routes) {
+  const urls = routes
+    .map(
+      (r) =>
+        `  <url>\n    <loc>${siteUrl}${r === '/' ? '/' : r}</loc>\n    <lastmod>${DATA_DATE}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${r === '/' ? '1.0' : '0.8'}</priority>\n  </url>`,
+    )
+    .join('\n');
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+}
+
+export function writeSeoAndGeoFiles(distDir, siteUrl, routes) {
+  writeFileSync(join(distDir, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`, 'utf8');
+  writeFileSync(join(distDir, 'sitemap.xml'), buildSitemapXml(siteUrl, routes), 'utf8');
+  writeFileSync(join(distDir, 'llms.txt'), buildLlmsTxt(siteUrl), 'utf8');
+  writeFileSync(join(distDir, 'llms-full.txt'), buildLlmsFullTxt(siteUrl), 'utf8');
+  writeFileSync(join(distDir, 'openapi.json'), `${JSON.stringify(buildOpenApiSpec(siteUrl), null, 2)}\n`, 'utf8');
+}

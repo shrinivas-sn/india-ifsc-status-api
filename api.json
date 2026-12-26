@@ -8,7 +8,7 @@
   "source": {
     "name": "razorpay/ifsc releases and published merger sheets",
     "url": "https://github.com/razorpay/ifsc",
-    "license": "Dataset under public domain per razorpay/ifsc README (owner confirmation pending for the six merger sheet attachments before publish)."
+    "license": "Dataset under public domain per razorpay/ifsc README; includes the six merger CSV sheets published as release assets and wiki uploads of the same repository."
   },
   "not_provided": [
     "Guessed or heuristic replacements from branch name, MICR, or phone number",

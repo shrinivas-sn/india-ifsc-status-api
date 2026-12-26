@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India IFSC Status API exists: check if an Indian IFSC code is still listed and see sourced merger replacements, who built it, and how to report issues.",
+  "problem": "When Indian banks merge or renumber branches, older IFSC codes stop appearing in new releases while existing lookup APIs simply return 404 or keep serving outdated records. Checking whether a code was replaced requires downloading historical release files and six separate merger CSV sheets.",
+  "whyBuilt": "I built this API so payment and onboarding tools can check whether an IFSC code is listed, replaced with a sourced successor, or no longer listed in one keyless request. It never guesses replacements from branch names, MICR codes, or phone numbers.",
+  "audiences": [
+    "Fintech and payout engineers",
+    "Accounts-payable and ERP developers",
+    "Researchers tracking Indian bank mergers"
+  ],
+  "howMade": "A build script compares razorpay/ifsc CSV releases published since December 2024 with the six merger sheets published alongside the repository, storing one JSON shard per four-letter bank prefix. A weekly GitHub Actions workflow checks for new releases and marks dropped codes as no_longer_listed without deleting them.",
+  "updated": "2026-12-26"
+}

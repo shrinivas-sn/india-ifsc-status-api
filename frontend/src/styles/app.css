@@ -444,7 +444,7 @@ tr:last-child td {
 }
 
 .about-article {
-  display: block;
+  overflow-wrap: anywhere;
 }
 
 .about-dl {

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "PUNB-ORBC",
+    "merged_bank": "Oriental Bank of Commerce",
+    "acquirer": "Punjab National Bank",
+    "sheet_url": "https://github.com/razorpay/ifsc/releases/download/1.5.7/PUNB-ORBC-merger.csv",
+    "pair_count": 2370,
+    "replacements_no_longer_listed": 0
+  },
+  {
+    "id": "UBIN-CORP",
+    "merged_bank": "Corporation Bank",
+    "acquirer": "Union Bank of India",
+    "sheet_url": "https://github.com/razorpay/ifsc/releases/download/1.5.7/corp-ubin.csv",
+    "pair_count": 2509,
+    "replacements_no_longer_listed": 299
+  },
+  {
+    "id": "DBSS-LAVB",
+    "merged_bank": "Lakshmi Vilas Bank",
+    "acquirer": "DBS Bank India",
+    "sheet_url": "https://github.com/razorpay/ifsc/releases/download/v2.0.6/LAVB-DBSS.csv",
+    "pair_count": 563,
+    "replacements_no_longer_listed": 76
+  },
+  {
+    "id": "UBIN-ANDB",
+    "merged_bank": "Andhra Bank",
+    "acquirer": "Union Bank of India",
+    "sheet_url": "https://github.com/razorpay/ifsc/files/9307332/ANDB-UBIN.csv",
+    "pair_count": 2874,
+    "replacements_no_longer_listed": 295
+  },
+  {
+    "id": "CNRB-SYNB",
+    "merged_bank": "Syndicate Bank",
+    "acquirer": "Canara Bank",
+    "sheet_url": "https://github.com/razorpay/ifsc/files/9307335/SYNB-CNRB.csv",
+    "pair_count": 4136,
+    "replacements_no_longer_listed": 6
+  },
+  {
+    "id": "PUNB-UTBI",
+    "merged_bank": "United Bank of India",
+    "acquirer": "Punjab National Bank",
+    "sheet_url": "https://github.com/razorpay/ifsc/files/9307422/UTBI-PUNB.csv",
+    "pair_count": 1994,
+    "replacements_no_longer_listed": 0
+  }
+]

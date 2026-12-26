@@ -1,0 +1,62 @@
+{
+  "manifest_version": 1,
+  "slug": "india-ifsc-status",
+  "name": "India IFSC Status API",
+  "one_liner": "Free, keyless REST API checking whether an Indian IFSC code is still listed in razorpay/ifsc releases and returning sourced merger replacements.",
+  "category": "Finance",
+  "repo": "https://github.com/shrinivas-sn/india-ifsc-status-api",
+  "source": {
+    "name": "razorpay/ifsc releases and published merger sheets",
+    "url": "https://github.com/razorpay/ifsc",
+    "license": "Dataset under public domain per razorpay/ifsc README (owner confirmation pending for the six merger sheet attachments before publish)."
+  },
+  "not_provided": [
+    "Guessed or heuristic replacements from branch name, MICR, or phone number",
+    "Rural bank (RRB) merger mappings from copyrighted bank PDFs (for example Karnataka Vikas Grameena Bank to PKGB)",
+    "Proof that a bank has closed or merged a branch when a code is no longer listed",
+    "Confirmation that a payment transfer will succeed (always confirm with the payee's bank)",
+    "Full bank address, MICR, contact, or IMPS/NEFT/RTGS capability flags"
+  ],
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "sharded-committed-json"
+  },
+  "deploy": {
+    "portal_url": "https://india-ifsc-status-api.vercel.app",
+    "api_base_url": "https://india-ifsc-status-api.vercel.app",
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/about", "base": "portal", "kind": "page" },
+    { "path": "/v1/ifsc/CORP0000208", "base": "api", "kind": "api" },
+    { "path": "/v1/mergers", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
+  "submission": {
+    "terms": ["IFSC", "India bank merger", "retired IFSC", "razorpay ifsc", "banking"],
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": null,
+        "row": {
+          "title": "India IFSC Status",
+          "url": "https://india-ifsc-status-api.vercel.app/docs",
+          "description": "Check if an Indian IFSC code is still listed and see sourced merger replacements",
+          "category": "Finance",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "name": "India IFSC Status API",
+  "latest_release": {
+    "tag": "v2.0.62",
+    "published_at": "2026-09-01T11:55:03Z"
+  },
+  "releases_compared": [
+    {
+      "tag": "v2.0.38",
+      "published_at": "2024-12-09T13:58:40Z"
+    },
+    {
+      "tag": "v2.0.39",
+      "published_at": "2025-01-30T07:56:42Z"
+    },
+    {
+      "tag": "v2.0.40",
+      "published_at": "2025-02-12T11:29:42Z"
+    },
+    {
+      "tag": "v2.0.42",
+      "published_at": "2025-02-13T09:40:34Z"
+    },
+    {
+      "tag": "v2.0.43",
+      "published_at": "2025-03-24T05:31:53Z"
+    },
+    {
+      "tag": "v2.0.44",
+      "published_at": "2025-05-14T12:39:26Z"
+    },
+    {
+      "tag": "v2.0.45",
+      "published_at": "2025-07-07T10:35:02Z"
+    },
+    {
+      "tag": "v2.0.47",
+      "published_at": "2025-07-22T06:51:10Z"
+    },
+    {
+      "tag": "v2.0.47.1",
+      "published_at": "2025-08-05T08:11:00Z"
+    },
+    {
+      "tag": "v2.0.48",
+      "published_at": "2025-09-11T17:02:22Z"
+    },
+    {
+      "tag": "v2.0.49",
+      "published_at": "2025-10-24T10:57:28Z"
+    },
+    {
+      "tag": "v2.0.50",
+      "published_at": "2025-11-14T07:32:25Z"
+    },
+    {
+      "tag": "v2.0.51",
+      "published_at": "2025-12-17T09:46:53Z"
+    },
+    {
+      "tag": "v2.0.53",
+      "published_at": "2026-01-09T08:50:56Z"
+    },
+    {
+      "tag": "v2.0.54",
+      "published_at": "2026-01-28T11:16:30Z"
+    },
+    {
+      "tag": "v2.0.55",
+      "published_at": "2026-02-25T13:29:09Z"
+    },
+    {
+      "tag": "v2.0.56",
+      "published_at": "2026-03-12T14:16:02Z"
+    },
+    {
+      "tag": "v2.0.57",
+      "published_at": "2026-03-23T10:40:13Z"
+    },
+    {
+      "tag": "v2.0.58",
+      "published_at": "2026-05-13T05:59:00Z"
+    },
+    {
+      "tag": "v2.0.59",
+      "published_at": "2026-05-27T12:47:52Z"
+    },
+    {
+      "tag": "v2.0.60",
+      "published_at": "2026-07-03T04:14:06Z"
+    },
+    {
+      "tag": "v2.0.61",
+      "published_at": "2026-07-15T09:11:39Z"
+    },
+    {
+      "tag": "v2.0.62",
+      "published_at": "2026-09-01T11:55:03Z"
+    }
+  ],
+  "latest_fetched_at": "2026-12-26T13:12:23.676Z",
+  "fetched_date": "2026-12-26",
+  "counts": {
+    "total": 202883,
+    "listed": 183214,
+    "replaced": 14446,
+    "no_longer_listed": 5223,
+    "sheet_pairs": 14446,
+    "replacements_no_longer_listed": 676,
+    "mergers": 6,
+    "shards": 265
+  },
+  "max_shard": {
+    "file": "SBIN.json",
+    "bytes": 4795973
+  },
+  "missing_sheets": [],
+  "inputs": [
+    {
+      "kind": "release",
+      "tag": "v2.0.62",
+      "published_at": "2026-09-01T11:55:03Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.62/IFSC.csv",
+      "bytes": 36368257,
+      "sha256": "f03870a0ecb06f6c7606c90e4743fc63f9111f088a7175b871c2516bdb8f468e"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.61",
+      "published_at": "2026-07-15T09:11:39Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.61/IFSC.csv",
+      "bytes": 36263567,
+      "sha256": "8f7f26f910540b6b277f254d9d18f0c85f0cbd7140e8f89dff7b8e44b2ad2d3e"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.60",
+      "published_at": "2026-07-03T04:14:06Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.60/IFSC.csv",
+      "bytes": 36210144,
+      "sha256": "ddc4bcd986dc48ba4b37b02dde56cf04b001da9955af2a1f164c7609446eb2ce"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.59",
+      "published_at": "2026-05-27T12:47:52Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.59/IFSC.csv",
+      "bytes": 36155290,
+      "sha256": "60daa45aba22fb20f8c14c7de3f27e84b1a5ed33a80b0b6bbc10afbebdc6d5db"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.58",
+      "published_at": "2026-05-13T05:59:00Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.58/IFSC.csv",
+      "bytes": 35940470,
+      "sha256": "5d8098f6f96d9f74580c1c2b664a1271f4d0fb0d317ee44ba51d199151c04e1e"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.57",
+      "published_at": "2026-03-23T10:40:13Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.57/IFSC.csv",
+      "bytes": 35488109,
+      "sha256": "a41f7ce0af694d76143debf08d2fc033d69be9543c27fa41dfe6702e4813630f"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.56",
+      "published_at": "2026-03-12T14:16:02Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.56/IFSC.csv",
+      "bytes": 35255976,
+      "sha256": "1e84af03d7e1a2ab721de17460aad39f047637eb1c256ab69b9da785ccc4cd2b"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.55",
+      "published_at": "2026-02-25T13:29:09Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.55/IFSC.csv",
+      "bytes": 35375438,
+      "sha256": "74a11b9e1b4907deb471e2a51d584b5b49f60a1fd1aca6dead3ab14d1528de1a"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.54",
+      "published_at": "2026-01-28T11:16:30Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.54/IFSC.csv",
+      "bytes": 35255976,
+      "sha256": "1e84af03d7e1a2ab721de17460aad39f047637eb1c256ab69b9da785ccc4cd2b"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.53",
+      "published_at": "2026-01-09T08:50:56Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.53/IFSC.csv",
+      "bytes": 35232657,
+      "sha256": "4717a5151695eed80f59d67ea69fda831a0ebec701498c41123cdc353374a85a"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.51",
+      "published_at": "2025-12-17T09:46:53Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.51/IFSC.csv",
+      "bytes": 35097623,
+      "sha256": "ecb151eaa17df856a5ed6e21191c481cf2076b9276637746519b9a48a6aeca7b"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.50",
+      "published_at": "2025-11-14T07:32:25Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.50/IFSC.csv",
+      "bytes": 35069420,
+      "sha256": "6cad033db9856ead25c7a61c5b28ef5217d715ff0fbdb1ff6e006fd985a010ce"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.49",
+      "published_at": "2025-10-24T10:57:28Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.49/IFSC.csv",
+      "bytes": 33622212,
+      "sha256": "2a6344ee867f8dacb7745164ce2bfbd545f67e91ebed7efa79605f55cc113eb0"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.48",
+      "published_at": "2025-09-11T17:02:22Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.48/IFSC.csv",
+      "bytes": 35476020,
+      "sha256": "db54a4d4a4f701c797514ff6de302cb3ae0702b17691ad4c44cd0b1095eb5616"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.47.1",
+      "published_at": "2025-08-05T08:11:00Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.47.1/IFSC.csv",
+      "bytes": 35022610,
+      "sha256": "3a13ae71cf907e5eef402ababfb28ec7ea8eb728cbf99d778f11be8ce0bed776"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.47",
+      "published_at": "2025-07-22T06:51:10Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.47/IFSC.csv",
+      "bytes": 34965412,
+      "sha256": "5c9668cdea735ad4affaac69656b8d89bb69e36e87811509cc199245ea3e96fe"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.45",
+      "published_at": "2025-07-07T10:35:02Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.45/IFSC.csv",
+      "bytes": 34921912,
+      "sha256": "6e96cdf0cc667feacb959bb3ccd2a9e42889d4f38e4b3cf5f826fbb87f4666ea"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.44",
+      "published_at": "2025-05-14T12:39:26Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.44/IFSC.csv",
+      "bytes": 34819164,
+      "sha256": "0a029716d561e00588e1c279426bbdb80819f4d4204be04e4e0b525b7810eb88"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.43",
+      "published_at": "2025-03-24T05:31:53Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.43/IFSC.csv",
+      "bytes": 34646698,
+      "sha256": "6ac6227e25c652e6dca61b4559a46f1698327ec93c62a3e0fd8d93c011af098b"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.42",
+      "published_at": "2025-02-13T09:40:34Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.42/IFSC.csv",
+      "bytes": 34438048,
+      "sha256": "ae21e046642747420c53e47a9fc54e2fff957cce256de09ec1dd75b8782541ba"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.40",
+      "published_at": "2025-02-12T11:29:42Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.40/IFSC.csv",
+      "bytes": 34438048,
+      "sha256": "ae21e046642747420c53e47a9fc54e2fff957cce256de09ec1dd75b8782541ba"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.39",
+      "published_at": "2025-01-30T07:56:42Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.39/IFSC.csv",
+      "bytes": 34371244,
+      "sha256": "eeecd2f68649f288ddd6af3fcdd6b0d86c343a12cbea90c78429289a199920a2"
+    },
+    {
+      "kind": "release",
+      "tag": "v2.0.38",
+      "published_at": "2024-12-09T13:58:40Z",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.38/IFSC.csv",
+      "bytes": 34148665,
+      "sha256": "7f7a363667328be4021d9de4a9ca0d350b207a3fe68efd80bcb86f1b697fc6af"
+    },
+    {
+      "kind": "merger_sheet",
+      "id": "PUNB-ORBC",
+      "url": "https://github.com/razorpay/ifsc/releases/download/1.5.7/PUNB-ORBC-merger.csv",
+      "bytes": 56902,
+      "sha256": "a28b0aa2e838019ec72fbf88da0d4fcbac7e6db9d9af8b36bcf18122693a12c2"
+    },
+    {
+      "kind": "merger_sheet",
+      "id": "UBIN-CORP",
+      "url": "https://github.com/razorpay/ifsc/releases/download/1.5.7/corp-ubin.csv",
+      "bytes": 60224,
+      "sha256": "c587dc5ee8c4847ee7005687bcc03e979a7945d7320383276e819e37fbe354c3"
+    },
+    {
+      "kind": "merger_sheet",
+      "id": "DBSS-LAVB",
+      "url": "https://github.com/razorpay/ifsc/releases/download/v2.0.6/LAVB-DBSS.csv",
+      "bytes": 87526,
+      "sha256": "b07a266a2d912c43cd7100ab4599bed0e9c3fa7c392b3c6ea00e1528f9334308"
+    },
+    {
+      "kind": "merger_sheet",
+      "id": "UBIN-ANDB",
+      "url": "https://github.com/razorpay/ifsc/files/9307332/ANDB-UBIN.csv",
+      "bytes": 68976,
+      "sha256": "d755da73b988871b173031ad0ccbd2bdda74cb64adfc3a509808e38fcc3be60d"
+    },
+    {
+      "kind": "merger_sheet",
+      "id": "CNRB-SYNB",
+      "url": "https://github.com/razorpay/ifsc/files/9307335/SYNB-CNRB.csv",
+      "bytes": 99264,
+      "sha256": "0d83c4c3ec0a74dec08bf2d01f2627323546abd38281f0337ced66a59f3bc069"
+    },
+    {
+      "kind": "merger_sheet",
+      "id": "PUNB-UTBI",
+      "url": "https://github.com/razorpay/ifsc/files/9307422/UTBI-PUNB.csv",
+      "bytes": 47856,
+      "sha256": "14f04b81dc856f3f0137590cd377e7efce5a34a00dd2759cdb51c33f63d67f96"
+    }
+  ],
+  "source": {
+    "name": "razorpay/ifsc releases and published merger sheets",
+    "url": "https://github.com/razorpay/ifsc",
+    "license": "Dataset under public domain per razorpay/ifsc README (owner confirmation pending for the six merger sheets)."
+  },
+  "note": "Confirm with the payee's bank before sending money."
+}

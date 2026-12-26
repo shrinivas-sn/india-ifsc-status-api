@@ -443,6 +443,10 @@ tr:last-child td {
   font-size: 0.92rem;
 }
 
+.about-article {
+  display: block;
+}
+
 .about-dl {
   display: grid;
   gap: 0.6rem;

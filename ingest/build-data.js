@@ -462,7 +462,7 @@ async function main() {
     source: {
       name: 'razorpay/ifsc releases and published merger sheets',
       url: 'https://github.com/razorpay/ifsc',
-      license: 'Dataset under public domain per razorpay/ifsc README (owner confirmation pending for the six merger sheets).',
+      license: 'Dataset under public domain per razorpay/ifsc README; includes the six merger CSV sheets published as release assets and wiki uploads of the same repository.',
     },
     note: 'Confirm with the payee\'s bank before sending money.',
   };

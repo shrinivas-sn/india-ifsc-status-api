@@ -93,6 +93,11 @@
       "oneLiner": "Free, keyless REST API for Ministry of Corporate Affairs (MCA) company master lookup by CIN, name prefix, or state."
     },
     {
+      "name": "India Crime Statistics API",
+      "portal": "https://india-crime-statistics-api.vercel.app",
+      "oneLiner": "Free, keyless REST API serving checked official National Crime Records Bureau (NCRB) tables from data.gov.in with row-level provenance."
+    },
+    {
       "name": "India Criminal Law Crosswalk API",
       "portal": "https://india-criminal-law-crosswalk-api.vercel.app",
       "oneLiner": "Free, keyless REST API providing bidirectional section crosswalks across IPC 1860 <-> BNS 2023, CrPC 1973 <-> BNSS 2023, and IEA 1872 <-> BSA 2023 from…"
@@ -206,6 +211,11 @@
       "name": "NLEM 2022 Essential Medicines API",
       "portal": "https://india-nlem-2022-api.vercel.app",
       "oneLiner": "Free, keyless REST API for India's National List of Essential Medicines (NLEM 2022, S.O."
+    },
+    {
+      "name": "RBI Lender Check API",
+      "portal": "https://rbi-lender-check-api.vercel.app",
+      "oneLiner": "Free, keyless REST API checking lenders against Reserve Bank of India NBFC lists, the forex Alert List, and monetary penalty press releases since 2023."
     }
   ]
 }
